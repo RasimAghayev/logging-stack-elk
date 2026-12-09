@@ -1,0 +1,41 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Elasticsearch
+elasticsearch/ @RasimAghayev
+
+# Logstash
+logstash/ @RasimAghayev
+
+# Kibana
+kibana/ @RasimAghayev
+
+# Filebeat
+filebeat/ @RasimAghayev
+
+# Fluentd
+fluentd/ @RasimAghayev
+
+# Kubernetes
+kubernetes/ @RasimAghayev
+
+# Helm
+helm/ @RasimAghayev
+
+# Docker Compose
+docker-compose/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+docs/ @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
